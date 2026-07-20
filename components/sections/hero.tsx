@@ -33,7 +33,7 @@ export function Hero() {
         initial={{ opacity: 0, scale: 0.96 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.6, delay: 0.1 }}
-        className="overflow-hidden rounded-2xl shadow-xl"
+        className="overflow-hidden rounded-2xl shadow-xl aspect-[4/3]"
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
