@@ -17,6 +17,7 @@ export function FinalCta() {
         </p>
       ) : (
         <form
+          noValidate
           className="mx-auto mt-6 flex max-w-md flex-col gap-3 sm:flex-row"
           onSubmit={(event) => {
             event.preventDefault();
@@ -28,8 +29,7 @@ export function FinalCta() {
           </label>
           <Input
             id="waitlist-email"
-            type="text"
-            inputMode="email"
+            type="email"
             autoComplete="email"
             placeholder="you@example.com"
             value={email}
