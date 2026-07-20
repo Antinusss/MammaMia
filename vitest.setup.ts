@@ -18,9 +18,7 @@ class IntersectionObserverStub {
   }
 }
 
-// @ts-expect-error jsdom lacks these browser APIs
 global.ResizeObserver = ResizeObserverStub;
-// @ts-expect-error jsdom lacks these browser APIs
 global.IntersectionObserver = IntersectionObserverStub;
 
 Object.defineProperty(window, "matchMedia", {
