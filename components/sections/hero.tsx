@@ -37,7 +37,7 @@ export function Hero() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="https://images.unsplash.com/photo-1590179068383-b9c69aacebd3?auto=format&fit=crop&w=900&q=80"
+          src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=900&q=80"
           alt="A young family smiling together at home"
           className="h-full w-full object-cover"
         />
