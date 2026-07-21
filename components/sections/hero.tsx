@@ -1,7 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
-import { Button } from "@/components/ui/button";
+import { Button, buttonVariants } from "@/components/ui/button";
 import { Section } from "@/components/ui/section";
 
 export function Hero() {
@@ -21,9 +22,15 @@ export function Hero() {
           to everything your child no longer needs.
         </p>
         <div className="mt-8 flex flex-wrap gap-4">
-          <Button size="lg" className="bg-forest hover:bg-forest/90">
+          <Link
+            href="/dashboard"
+            className={buttonVariants({
+              size: "lg",
+              className: "bg-forest hover:bg-forest/90",
+            })}
+          >
             See how it works
-          </Button>
+          </Link>
           <Button size="lg" variant="outline">
             Explore the experience
           </Button>
