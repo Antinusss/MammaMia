@@ -4,6 +4,7 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Section } from "@/components/ui/section";
+import { cn } from "@/lib/utils";
 
 export function Hero() {
   return (
@@ -24,10 +25,7 @@ export function Hero() {
         <div className="mt-8 flex flex-wrap gap-4">
           <Link
             href="/dashboard"
-            className={buttonVariants({
-              size: "lg",
-              className: "bg-forest hover:bg-forest/90",
-            })}
+            className={cn(buttonVariants({ size: "lg" }), "bg-forest hover:bg-forest/90")}
           >
             See how it works
           </Link>
